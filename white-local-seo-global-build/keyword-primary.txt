@@ -1,0 +1,20 @@
+/services/local-seo/  |  Primary keyword: local SEO services
+/services/gmb-optimization/  |  Primary keyword: GMB optimization services
+/services/local-citations/  |  Primary keyword: local citation services
+/services/link-building/  |  Primary keyword: link building services
+/services/web-design/  |  Primary keyword: web design services for local businesses
+/services/content-writing/  |  Primary keyword: SEO content writing services
+/services/social-media-management/  |  Primary keyword: social media management services
+/services/google-ads/  |  Primary keyword: Google Ads management services
+/services/website-maintenance/  |  Primary keyword: website maintenance services
+/  |  Primary keyword: local SEO agency
+/about/  |  Primary keyword: White Local SEO
+/contact/  |  Primary keyword: local SEO consultation
+/topical-authority/  |  Primary keyword: topical authority SEO
+/topical-authority/for-google/  |  Primary keyword: topical authority for Google
+/topical-authority/for-facebook/  |  Primary keyword: Facebook topical authority
+/topical-authority/for-linkedin/  |  Primary keyword: LinkedIn topical authority
+/topical-authority/for-reddit/  |  Primary keyword: Reddit topical authority
+/industries/  |  Primary keyword: SEO services by industry
+/locations/  |  Primary keyword: local SEO agency locations
+/blog/  |  Primary keyword: local SEO blog

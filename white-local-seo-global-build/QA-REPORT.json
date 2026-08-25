@@ -1,0 +1,342 @@
+[
+  {
+    "file": "index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      91,
+      90,
+      84,
+      89,
+      140
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "topical-authority/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      87,
+      90,
+      87,
+      89,
+      138
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "locations/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      94,
+      90,
+      88,
+      93,
+      142
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "industries/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      92,
+      86,
+      92,
+      90,
+      142
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "about/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      89,
+      89,
+      89,
+      91,
+      142
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "contact/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      90,
+      92,
+      85,
+      93,
+      142
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "blog/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      86,
+      88,
+      95,
+      93,
+      140
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/google-ads/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/local-citations/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/content-writing/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/social-media-management/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      83,
+      83,
+      86,
+      86,
+      139
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/local-seo/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/link-building/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/website-maintenance/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/gmb-optimization/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "services/web-design/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      81,
+      81,
+      84,
+      84,
+      137
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "topical-authority/for-google/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      88,
+      91,
+      88,
+      90,
+      142
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "topical-authority/for-linkedin/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      88,
+      91,
+      88,
+      90,
+      142
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "topical-authority/for-reddit/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      88,
+      91,
+      88,
+      90,
+      142
+    ],
+    "sample_long_sentences": []
+  },
+  {
+    "file": "topical-authority/for-facebook/index.html",
+    "h1": 1,
+    "h2": 14,
+    "ctas": 5,
+    "em_dash": false,
+    "long_sentences": 0,
+    "long_paragraphs": 0,
+    "cta_total_words": [
+      88,
+      91,
+      88,
+      90,
+      142
+    ],
+    "sample_long_sentences": []
+  }
+]

@@ -1,0 +1,143 @@
+FRESH CTA HOOK REVIEW
+Mark each hook KEEP or REPLACE.
+
+/services/local-seo/
+  1. [REVIEW] Local SEO should start with fewer unknowns
+  2. [REVIEW] Find the first local seo fix worth making
+  3. [REVIEW] Make local seo reporting useful again
+  4. [REVIEW] Keep local seo from turning into hidden scope
+  5. [REVIEW] Give local seo a cleaner next move
+
+/services/gmb-optimization/
+  1. [REVIEW] GMB Optimization should start with fewer unknowns
+  2. [REVIEW] Find the first gmb optimization fix worth making
+  3. [REVIEW] Make gmb optimization reporting useful again
+  4. [REVIEW] Keep gmb optimization from turning into hidden scope
+  5. [REVIEW] Give gmb optimization a cleaner next move
+
+/services/local-citations/
+  1. [REVIEW] Local Citations should start with fewer unknowns
+  2. [REVIEW] Find the first local citations fix worth making
+  3. [REVIEW] Make local citations reporting useful again
+  4. [REVIEW] Keep local citations from turning into hidden scope
+  5. [REVIEW] Give local citations a cleaner next move
+
+/services/link-building/
+  1. [REVIEW] Link Building should start with fewer unknowns
+  2. [REVIEW] Find the first link building fix worth making
+  3. [REVIEW] Make link building reporting useful again
+  4. [REVIEW] Keep link building from turning into hidden scope
+  5. [REVIEW] Give link building a cleaner next move
+
+/services/web-design/
+  1. [REVIEW] Web Design should start with fewer unknowns
+  2. [REVIEW] Find the first web design fix worth making
+  3. [REVIEW] Make web design reporting useful again
+  4. [REVIEW] Keep web design from turning into hidden scope
+  5. [REVIEW] Give web design a cleaner next move
+
+/services/content-writing/
+  1. [REVIEW] Content Writing should start with fewer unknowns
+  2. [REVIEW] Find the first content writing fix worth making
+  3. [REVIEW] Make content writing reporting useful again
+  4. [REVIEW] Keep content writing from turning into hidden scope
+  5. [REVIEW] Give content writing a cleaner next move
+
+/services/social-media-management/
+  1. [REVIEW] Social Media Management should start with fewer unknowns
+  2. [REVIEW] Find the first social media management fix worth making
+  3. [REVIEW] Make social media management reporting useful again
+  4. [REVIEW] Keep social media management from turning into hidden scope
+  5. [REVIEW] Give social media management a cleaner next move
+
+/services/google-ads/
+  1. [REVIEW] Google Ads should start with fewer unknowns
+  2. [REVIEW] Find the first google ads fix worth making
+  3. [REVIEW] Make google ads reporting useful again
+  4. [REVIEW] Keep google ads from turning into hidden scope
+  5. [REVIEW] Give google ads a cleaner next move
+
+/services/website-maintenance/
+  1. [REVIEW] Website Maintenance should start with fewer unknowns
+  2. [REVIEW] Find the first website maintenance fix worth making
+  3. [REVIEW] Make website maintenance reporting useful again
+  4. [REVIEW] Keep website maintenance from turning into hidden scope
+  5. [REVIEW] Give website maintenance a cleaner next move
+
+/
+  1. [REVIEW] Do not let a mixed SEO brief hide the first useful task
+  2. [REVIEW] Fix the route before adding more local SEO pages
+  3. [REVIEW] Turn the monthly report into a decision tool
+  4. [REVIEW] Build topical depth without turning the site into a content warehouse
+  5. [REVIEW] Give white local seo a cleaner next move
+
+/about/
+  1. [REVIEW] Do not let one local signal become the whole map
+  2. [REVIEW] Turn a broad SEO request into one workable brief
+  3. [REVIEW] Make white-label delivery easier to explain to your client
+  4. [REVIEW] Shorten the gap between a problem and its owner
+  5. [REVIEW] Give about white local seo a cleaner next move
+
+/contact/
+  1. [REVIEW] Send the problem before you send a giant task list
+  2. [REVIEW] Get a scope that matches the actual local search problem
+  3. [REVIEW] Keep contact details simple and consistent
+  4. [REVIEW] Start from the buyer context, not a generic SEO label
+  5. [REVIEW] Give contact white local seo a cleaner next move
+
+/topical-authority/
+  1. [REVIEW] Build the multiple platforms topic map before publishing another page
+  2. [REVIEW] Make every multiple platforms link useful before it becomes strategic
+  3. [REVIEW] Replace the fake multiple platforms authority score with real checks
+  4. [REVIEW] Keep multiple platforms authority work useful enough to stand alone
+  5. [REVIEW] Give topical authority a cleaner next move
+
+/topical-authority/for-google/
+  1. [REVIEW] Build the google topic map before publishing another page
+  2. [REVIEW] Make every google link useful before it becomes strategic
+  3. [REVIEW] Replace the fake google authority score with real checks
+  4. [REVIEW] Keep google authority work useful enough to stand alone
+  5. [REVIEW] Give topical authority for google a cleaner next move
+
+/topical-authority/for-facebook/
+  1. [REVIEW] Build the facebook topic map before publishing another page
+  2. [REVIEW] Make every facebook link useful before it becomes strategic
+  3. [REVIEW] Replace the fake facebook authority score with real checks
+  4. [REVIEW] Keep facebook authority work useful enough to stand alone
+  5. [REVIEW] Give topical authority for facebook a cleaner next move
+
+/topical-authority/for-linkedin/
+  1. [REVIEW] Build the linkedin topic map before publishing another page
+  2. [REVIEW] Make every linkedin link useful before it becomes strategic
+  3. [REVIEW] Replace the fake linkedin authority score with real checks
+  4. [REVIEW] Keep linkedin authority work useful enough to stand alone
+  5. [REVIEW] Give topical authority for linkedin a cleaner next move
+
+/topical-authority/for-reddit/
+  1. [REVIEW] Build the reddit topic map before publishing another page
+  2. [REVIEW] Make every reddit link useful before it becomes strategic
+  3. [REVIEW] Replace the fake reddit authority score with real checks
+  4. [REVIEW] Keep reddit authority work useful enough to stand alone
+  5. [REVIEW] Give topical authority for reddit a cleaner next move
+
+/industries/
+  1. [REVIEW] Start with the trade before choosing the local SEO angle
+  2. [REVIEW] Keep industry specificity without inventing proof
+  3. [REVIEW] Make the industry page a guide, not a second service catalog
+  4. [REVIEW] Give each industry enough depth without creating content clones
+  5. [REVIEW] Give seo services by industry a cleaner next move
+
+/locations/
+  1. [REVIEW] Use the right city path without inventing a local office
+  2. [REVIEW] Keep Canada pages local without turning them into doorway copies
+  3. [REVIEW] Make every Ireland city page earn its own place
+  4. [REVIEW] Build fewer thin location pages and more useful local routes
+  5. [REVIEW] Give white local seo locations a cleaner next move
+
+/blog/
+  1. [REVIEW] Protect the blog plan from invented titles
+  2. [REVIEW] Keep one article focused enough to deserve its own URL
+  3. [REVIEW] Use semantic coverage without turning the article into a glossary dump
+  4. [REVIEW] Let the article finish its teaching job before asking for action
+  5. [REVIEW] Give local seo blog a cleaner next move
+
